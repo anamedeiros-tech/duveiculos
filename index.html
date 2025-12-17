@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Próximos Passos - I Du Veículos | Gestão G30</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #0f172a; /* Slate 950 */
+            color: #f8fafc;
+        }
+        .task-card { 
+            transition: all 0.3s ease; 
+            border-left: 4px solid transparent; 
+            background-color: #1e293b; /* Slate 800 */
+        }
+        .task-card:hover { 
+            border-left-color: #f97316; /* Orange 500 */
+            background-color: #334155; /* Slate 700 */
+            transform: translateX(4px);
+        }
+        input[type="checkbox"] {
+            accent-color: #f97316;
+        }
+        input[type="checkbox"]:checked + div span { 
+            text-decoration: line-through; 
+            opacity: 0.5; 
+        }
+        .section-header {
+            background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%);
+        }
+        .logo-container {
+            width: 140px;
+            height: auto;
+            overflow: hidden;
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.5rem;
+            filter: drop-shadow(0 0 8px rgba(249,115,22,0.3));
+        }
+        .logo-container img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+        .g30-badge {
+            background-color: #f97316;
+            color: #000;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header com Logo G30 e Contexto I Du Veículos -->
+        <header class="mb-10 text-center">
+            <div class="logo-container">
+                <img src="https://github.com/Giovanag30/g30/raw/8064860730a55365eaf57019917177446979d57b/g30.jpg" alt="Logo G30 - Gestão de Performance" onerror="this.parentElement.innerHTML='<i class=\'fas fa-rocket fa-3x text-orange-600\'></i>'">
+            </div>
+            <div class="g30-badge">Planejamento por G30</div>
+            <h1 class="text-4xl font-extrabold text-white tracking-tight">Plano de Ação: <span class="text-orange-500">I Du Veículos</span></h1>
+            <p class="text-slate-400 mt-2 text-lg italic">"Acelerando resultados com inteligência comercial"</p>
+        </header>
+
+        <!-- Container de Tarefas -->
+        <div class="bg-slate-900 rounded-3xl shadow-2xl border border-slate-800 overflow-hidden">
+            
+            <!-- Marketing & Redes Sociais -->
+            <div class="p-6 border-b border-slate-800 section-header">
+                <h2 class="text-sm font-bold uppercase tracking-widest text-orange-500 flex items-center">
+                    <i class="fas fa-bullhorn mr-3"></i> Marketing & Redes Sociais
+                </h2>
+            </div>
+            <div class="divide-y divide-slate-800">
+                <label class="task-card flex items-start p-6 cursor-pointer border-b border-slate-800/50">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Ajustar Bio do Instagram</span>
+                        <p class="text-slate-400 text-sm">Incluir cidade (Lins), estado (SP) e credibilidade "Desde 2008".</p>
+                    </div>
+                </label>
+                <label class="task-card flex items-start p-6 cursor-pointer border-b border-slate-800/50">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Rotina de Stories</span>
+                        <p class="text-slate-400 text-sm">Garantir a postagem de 4 a 5 stories diários com foco em humanização.</p>
+                    </div>
+                </label>
+                <label class="task-card flex items-start p-6 cursor-pointer">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Provas Sociais em Vídeo</span>
+                        <p class="text-slate-400 text-sm">Criar o hábito de gravar clientes e entregas, mesmo sem edição imediata.</p>
+                    </div>
+                </label>
+            </div>
+
+            <!-- Comercial & Operacional -->
+            <div class="p-6 border-b border-slate-800 section-header mt-2">
+                <h2 class="text-sm font-bold uppercase tracking-widest text-orange-500 flex items-center">
+                    <i class="fas fa-briefcase mr-3"></i> Comercial & Operacional
+                </h2>
+            </div>
+            <div class="divide-y divide-slate-800">
+                <label class="task-card flex items-start p-6 cursor-pointer border-b border-slate-800/50">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Registro de Leads no Sistema BOOM</span>
+                        <p class="text-slate-400 text-sm">Registrar obrigatoriamente todos os clientes que entram em contato ou visitam a loja.</p>
+                    </div>
+                </label>
+                <label class="task-card flex items-start p-6 cursor-pointer border-b border-slate-800/50">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Alinhamento de Tráfego Pago</span>
+                        <p class="text-slate-400 text-sm">Reunião Beto + Wirley para tirar dúvidas sobre o gestor de anúncios do Meta.</p>
+                    </div>
+                </label>
+                <label class="task-card flex items-start p-6 cursor-pointer">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Gestão de Equipamento</span>
+                        <p class="text-slate-400 text-sm">Adquirir microfone para melhor qualidade de áudio nos vídeos.</p>
+                    </div>
+                </label>
+            </div>
+
+            <!-- Estratégico -->
+            <div class="p-6 border-b border-slate-800 section-header mt-2">
+                <h2 class="text-sm font-bold uppercase tracking-widest text-orange-500 flex items-center">
+                    <i class="fas fa-chart-line mr-3"></i> Estratégico (Metas 2026)
+                </h2>
+            </div>
+            <div class="divide-y divide-slate-800">
+                <label class="task-card flex items-start p-6 cursor-pointer border-b border-slate-800/50">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Mentoria Guga (Performance 2025)</span>
+                        <p class="text-slate-400 text-sm">Assistir à mentoria, analisar erros/acertos e definir metas para 2026.</p>
+                    </div>
+                </label>
+                <label class="task-card flex items-start p-6 cursor-pointer">
+                    <input type="checkbox" class="mt-1 h-6 w-6 rounded border-slate-600 bg-slate-700">
+                    <div class="ml-4">
+                        <span class="block font-semibold text-slate-100 text-lg">Coleta de Dados Pós-Recesso</span>
+                        <p class="text-slate-400 text-sm">Levantar dados de entradas, portais e agendamentos entre 17/12 e início de Janeiro.</p>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-10 text-center text-slate-500 text-sm">
+            <p>Estratégia Desenvolvida por <strong>G30</strong> para <strong>I Du Veículos</strong> &bull; Lins, SP &bull; 2025</p>
+        </footer>
+    </div>
+
+</body>
+</html>
